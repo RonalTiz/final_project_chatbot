@@ -1,0 +1,6 @@
+{
+    "require": {
+        "guzzlehttp/guzzle": "^7.10",
+        "smalot/pdfparser": "^2.12"
+    }
+}
